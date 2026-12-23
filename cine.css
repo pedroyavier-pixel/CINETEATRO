@@ -1866,12 +1866,30 @@ summary {
   border-radius: 18px; aspect-ratio: 1.46; overflow: hidden;
   background-image: radial-gradient(ellipse at center, #fffffff5 14%, #ffffff6b 55%, transparent 85%);
 }
-.treat, .sweet {
+.treat {
   width: 61%; aspect-ratio: 1; mix-blend-mode: multiply;
   background: url(./cine/concesion.webp) no-repeat; background-size: 400% 400%;
   transition: transform .2s;
 }
-.sweet { background-image: url(./cine/dulces.webp); }
+.snackImage { position:relative; isolation:isolate; }
+.pack { position:absolute; inset:12% 10%; transition:transform .24s ease-out; }
+.pack img,.pack canvas {display:block;width:100%;height:100%;object-fit:contain;}
+.pack[data-ready="true"] img,.pack:not([data-ready="true"]) canvas {display:none}
+.pack img {mix-blend-mode:multiply}
+.pack canvas {filter:drop-shadow(0 7px 5px rgb(24 13 7 / .17));}
+.bucketPlaceholder { color:#8b401c; width:43%; height:64%; stroke-width:1.4; }
+.candySearch {position:relative; display:flex; align-items:center; margin:0 0 18px; gap:0;}
+.candySearch svg,.candySearch span {position:absolute; pointer-events:none; color:#b7bac0;}
+.candySearch svg {left:14px; width:20px}
+.candySearch span {right:16px;font-size:.83rem}
+.candySearch input {margin:0; padding:12px 42px; border-radius:16px; font-size:16px;}
+.municipalBox {min-width:0;border:1px solid #ffca364a; background:#ffca3609;padding:16px;border-radius:16px;margin:14px 0 20px;}
+.municipalBox legend,.muniApplied {color:var(--gold);font-weight:600;}
+.municipalBox p,.muniApplied {font-size:.9rem;line-height:1.5;}
+.municipalBox .check {margin:0;}
+.municipalBox p:last-child {margin:8px 0 0;}
+.municipalBox [role="alert"] {color:#ffac99}
+.municipalBox .btn {margin-top:12px;}
 @media (hover:hover) {
   .snack:hover .snackImage > div { transform: scale(1.055); }
 }
@@ -1909,7 +1927,8 @@ summary {
   .snacks { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px 10px; }
   .snack { border-radius: 19px; padding: 6px; }
   .snackImage { border-radius: 14px; aspect-ratio: 1.21; }
-  .treat, .sweet { width: 74%; }
+  .treat { width: 74%; }
+  .pack {inset:12% 7%;}
   .snackBody { padding: 11px 5px 6px; }
   .snackBody h3 { font-size: 1rem; }
   .snackBody p { font-size: .875rem; }
