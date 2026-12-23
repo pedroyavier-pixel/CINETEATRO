@@ -2231,3 +2231,93 @@ summary {
   .stub .stubCode { display: block !important; }
   .stub .fareLabel { border: 1px solid currentColor; }
 }
+
+/* Eventos con venta externa. Conservar el arte panorámico completo. */
+.liveSection {
+  border-top: 1px solid var(--line);
+  margin-block: 12px 42px;
+  padding-top: 32px;
+}
+.liveSection .link { gap: 3px; margin-right: 0; min-height: 36px; }
+.liveShow {
+  border-radius: 24px;
+  background: linear-gradient(115deg, #18182a, #10121a 75%);
+  border: 1px solid #ffffff1a;
+  margin-top: 18px;
+  overflow: hidden;
+}
+.liveShow img, .liveArt { display: block; width: 100%; height: auto; }
+.liveArt:focus-visible { outline-offset: -4px; }
+.liveInfo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 28%);
+  align-items: center;
+  gap: clamp(24px, 5vw, 72px);
+  padding: clamp(25px, 3vw, 46px);
+}
+.liveCopy h3 {
+  margin-block: 13px 17px;
+  font-size: clamp(2rem, 3.1vw, 3.25rem);
+  line-height: 1.16;
+  text-wrap: balance;
+}
+.liveCopy h3 span {
+  display: inline-block;
+  color: #d4d4df;
+  font-size: .63em;
+  font-weight: 500;
+  letter-spacing: -.03em;
+}
+.liveGenre, .liveCopy time, .liveCopy time span, .liveVenue {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.liveGenre {
+  color: #cecedb;
+  font-size: .92rem;
+  font-weight: 500;
+  flex-wrap: wrap;
+}
+.liveGenre svg, .liveVenue svg { color: var(--gold); }
+.liveGenre span::before { content: "·"; margin-right: 9px; }
+.liveGenre b { font-size: .76rem; border: 1px solid #ffffff59; border-radius: 6px; padding: 1px 6px; }
+.liveCopy time {
+  flex-wrap: wrap;
+  gap: 9px 24px;
+  font-weight: 500;
+  color: var(--gold);
+}
+.liveCopy p { max-width: 65ch; margin: 21px 0 0; color: #d0d0dc; }
+.liveTickets .btn { width: 100%; min-height: 54px; }
+.liveVenue {
+  align-items: flex-start;
+  margin-bottom: 18px;
+  font-size: .95rem;
+  font-weight: 500;
+}
+.liveVenue span { display: block; margin-top: 3px; font-weight: 400; color: var(--muted); }
+.liveVenue svg { margin-top: 2px; }
+.liveTickets p { margin: 12px auto 0; line-height: 1.5; max-width: 30ch; text-align: center; font-size: .81rem; }
+@media (max-width: 925px) {
+  .liveInfo { grid-template-columns: minmax(0,1fr); gap: 22px; }
+  .liveTickets .btn { width: auto; }
+  .liveTickets p { max-width: none; text-align: left; }
+}
+@media (max-width: 680px) {
+  .liveSection { margin-block: 6px 30px; padding-top: 20px; }
+  .liveSection .link { font-size: .87rem; }
+  .liveShow { border-radius: 18px; margin-top: 11px; }
+  .liveInfo { padding: clamp(15px, 5vw, 25px); }
+  .liveGenre { font-size: clamp(.72rem, 3.45vw, .9rem); gap: 6px; }
+  .liveGenre span::before { margin-right: 6px; }
+  .liveGenre b { font-size: .73rem; padding: 0 4px; }
+  .liveCopy h3 { margin-block: 11px 15px; }
+  .liveCopy h3 span { display: block; margin-top: 3px; }
+  .liveCopy time { flex-direction: column; align-items: flex-start; font-size: .91rem; gap: 7px; }
+  .liveShow svg { width: 18px; height: 18px; }
+  .liveCopy p { margin-top: 15px; font-size: .92rem; line-height: 1.6; }
+  .liveVenue { font-size: .87rem; }
+  .liveTickets .btn { width: 100%; min-height: 48px; }
+  .liveTickets p { text-align: center; }
+}
