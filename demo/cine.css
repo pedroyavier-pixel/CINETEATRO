@@ -1877,6 +1877,8 @@ summary {
 .pack[data-ready="true"] img,.pack:not([data-ready="true"]) canvas {display:none}
 .pack img {mix-blend-mode:multiply}
 .pack canvas {filter:drop-shadow(0 7px 5px rgb(24 13 7 / .17));}
+.snackImage .comboCrunch { position:absolute; inset:63% 24% 5%; rotate:-6deg; pointer-events:none; }
+.snackImage .comboCrunch .pack { inset:0; }
 .bucketPlaceholder { color:#8b401c; width:43%; height:64%; stroke-width:1.4; }
 .candySearch {position:relative; display:flex; align-items:center; margin:0 0 18px; gap:0;}
 .candySearch svg,.candySearch span {position:absolute; pointer-events:none; color:#b7bac0;}
