@@ -1893,11 +1893,33 @@ summary {
 .modal:has(.snackOffer) { padding:0; }
 .modal:has(.snackOffer) .close { width:44px; height:44px; background:#090b0ed9; z-index:1; }
 .offerPhoto {
-  height:clamp(100px,20dvh,165px);
+  height:clamp(86px,16dvh,144px);
   background:linear-gradient(0deg,var(--card),transparent 58%),url(./cine/popcorn.jpg) center 44%/cover;
 }
 .offerBody { position:relative; margin-top:-16px; text-align:center; padding:0 clamp(15px,5vw,28px) 18px; }
 .offerBody h2 { margin:0 auto 18px; max-width:21ch; font-size:clamp(1.32rem,5.6vw,1.65rem); text-wrap:balance; line-height:1.18; }
+.offerCaption { color:var(--gold); font-weight:600; font-size:.87rem; margin:-7px 0 10px; }
+.offerChoices { display:grid; gap:8px; }
+.offerCombo { padding:10px; border-radius:18px; border:1px solid #41444b; background:#1e2127; text-align:left; }
+button.offerCombo { display:grid; align-items:center; grid-template-columns:1fr auto; gap:8px; }
+.offerCombo[aria-pressed=true] { border-color:var(--gold); background:#fac4190e; }
+.offerMark { border-radius:50%; width:18px; height:18px; border:1px solid #858a93; display:grid; place-items:center; }
+[aria-pressed=true] .offerMark { background:var(--gold); border-color:var(--gold); color:#171306; }
+.offerMark svg { stroke-width:3; }
+.offerLine { display:grid; grid-template-columns:clamp(50px,15vw,72px) 1fr auto; align-items:center; gap:10px; }
+.offerLine + .offerLine { border-top:1px solid #ffffff20; margin-top:10px; padding-top:10px; }
+.offerLine .snackImage { aspect-ratio:1; border-radius:13px; }
+.offerLine .treat { width:89%; }
+.offerInfo { min-width:0; line-height:1.3; overflow-wrap:anywhere; }
+.offerInfo strong, .offerLine b { font-size:.95rem; font-weight:600; }
+.offerInfo small { color:#ccd0d6; font-size:.8rem; display:block; margin-top:3px; }
+.offerLinks { display:flex; gap:8px; }
+.offerBody .offerLinks .btn { flex:1 0 auto; gap:3px; font-size:clamp(.76rem,3.35vw,.92rem); min-height:44px; padding:8px 4px; }
+@media (max-width:359px) {
+  .offerLine { grid-template-columns:minmax(0,1fr) auto; gap:6px; }
+  .offerLine > [aria-hidden] { display:none; }
+  .offerLinks .btn svg { display:none; }
+}
 .offerSizes { display:grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap:8px; margin-bottom:6px; }
 .offerSizes button {
   padding:10px 2px; border-radius:15px; border:1px solid #434850;
