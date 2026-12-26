@@ -2265,7 +2265,6 @@ summary {
 .seatLine b { margin-left: auto; }
 .removeSeat { width: 40px; height: 42px; display: grid; place-items: center; }
 .removeSeat svg { width: 19px; }
-.stub { border-left: 8px solid var(--fare-color); }
 .stub .stubCode { display: block; flex: none; }
 .stub .link { margin-right: 0; white-space: nowrap; }
 .focus .fareLabel { margin-bottom: 14px; font-size: 1rem; padding: 8px 16px; }
@@ -2275,7 +2274,7 @@ summary {
   .legend, .legend span { font-size: clamp(.75rem,3.4vw,.88rem); }
   .legend { gap: 12px; }
   .seatHint { font-size: .83rem; max-width: 35ch; }
-  .stub { gap: 6px; padding: 13px 10px; border-left-width: 6px; }
+  .stub { gap: 6px; padding: 13px 10px; }
   .stub p { font-size: .78rem; }
   .stub .link { font-size: .82rem; }
 }
