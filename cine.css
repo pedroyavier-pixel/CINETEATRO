@@ -1883,6 +1883,37 @@ summary {
 .candySearch svg {left:14px; width:20px}
 .candySearch span {right:16px;font-size:.83rem}
 .candySearch input {margin:0; padding:12px 42px; border-radius:16px; font-size:16px;}
+.candySearch input::-webkit-search-cancel-button { cursor:pointer; }
+.sampleNote, .cupInfo { display:flex; align-items:center; gap:6px; font-size:.83rem; line-height:1.4; }
+.sampleNote { margin:0 0 16px; }
+.cupInfo { margin:9px 0 0; color:var(--teal); font-weight:600; }
+.cupInfo svg, .sampleNote svg { width:17px; height:17px; flex:none; color:var(--teal); }
+.modal:has(.snackOffer) { padding:0; }
+.modal:has(.snackOffer) .close { width:44px; height:44px; background:#090b0ed9; z-index:1; }
+.offerPhoto {
+  height:clamp(100px,20dvh,165px);
+  background:linear-gradient(0deg,var(--card),transparent 58%),url(./cine/popcorn.jpg) center 44%/cover;
+}
+.offerBody { position:relative; margin-top:-16px; text-align:center; padding:0 clamp(15px,5vw,28px) 18px; }
+.offerBody h2 { margin:0 auto 18px; max-width:21ch; font-size:clamp(1.32rem,5.6vw,1.65rem); text-wrap:balance; line-height:1.18; }
+.offerSizes { display:grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap:8px; margin-bottom:6px; }
+.offerSizes button {
+  padding:10px 2px; border-radius:15px; border:1px solid #434850;
+  font-size:clamp(.76rem,3.45vw,.92rem); color:var(--muted); text-transform:capitalize;
+}
+.offerSizes strong { display:block; color:var(--paper); font-size:1rem; margin-top:3px; }
+.offerSizes button[aria-pressed=true] { border-color:var(--gold); background:#fac41912; }
+.offerSizes button[aria-pressed=true], .offerSizes button[aria-pressed=true] strong { color:var(--gold); }
+.offerSizes button:disabled strong { font-size:.75rem; }
+.offerBody .btn { margin:10px 0 0; padding:12px 8px; font-size:clamp(.85rem,3.65vw,.97rem); }
+.offerBody .link { margin:4px 0; color:var(--paper); min-height:44px; }
+.offerTime { display:flex; align-items:center; justify-content:center; gap:10px; font-size:.82rem; color:var(--muted); }
+.offerTime svg { width:16px; height:16px; }
+@media (max-height:620px) {
+  .offerPhoto { height:78px; }
+  .offerBody h2 { font-size:1.3rem; margin-bottom:12px; }
+  .offerBody .btn { min-height:44px; padding:8px; }
+}
 .municipalBox {min-width:0;border:1px solid #ffca364a; background:#ffca3609;padding:16px;border-radius:16px;margin:14px 0 20px;}
 .municipalBox legend,.muniApplied {color:var(--gold);font-weight:600;}
 .municipalBox p,.muniApplied {font-size:.9rem;line-height:1.5;}
@@ -1899,6 +1930,9 @@ summary {
 .sizes { display: flex; gap: 3px; border-radius: 30px; padding: 3px; background: #090b0ebd; margin: 14px 0 2px; }
 .sizes button { position: relative; flex: 1; border-radius: 24px; min-height: 34px; color: #ccd0d6; font-size: .85rem; }
 .sizes button[aria-pressed=true] { background: #fafafa; color: #101318; }
+.sizes:has(span) { border-radius:17px; }
+.sizes:has(span) button { min-width:0; padding:6px 0; border-radius:14px; line-height:1.35; }
+.sizes button span { display:block; font-size:.94em; white-space:nowrap; font-weight:500; }
 .sizes sup { position: absolute; right: 1px; top: -4px; font-size: .75rem; line-height: 18px; min-width: 18px; border-radius: 30px; background: var(--gold); color: black; }
 .snackBuy { display: flex; align-items: center; justify-content: space-between; margin-top: auto; padding-top: 16px; gap: 7px; flex-wrap: wrap; }
 .snackBuy > b { font-size: 1.22rem; letter-spacing: -.03em; }
@@ -1922,8 +1956,8 @@ summary {
 }
 @media (max-width: 680px) {
   .sub:has(.concessionLayout) { width: 92%; }
-  .sub:has(.concessionLayout) > .tabs { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); margin: 18px 0; }
-  .sub:has(.concessionLayout) > .tabs button { padding: 10px 0; font-size: clamp(.78rem,3.45vw,.92rem); }
+  .sub:has(.concessionLayout) > .tabs { display:grid; grid-template-columns: .83fr 1.17fr 1.05fr 1.16fr 1fr; gap:4px; margin:18px 0; }
+  .sub:has(.concessionLayout) > .tabs button { min-height:44px; padding:8px 0; font-size:clamp(.75rem,3.12vw,.92rem); }
   .snacks { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px 10px; }
   .snack { border-radius: 19px; padding: 6px; }
   .snackImage { border-radius: 14px; aspect-ratio: 1.21; }
@@ -1940,6 +1974,9 @@ summary {
   .stepper b { min-width: 16px; font-size: .88rem; }
 }
 @media (max-width: 370px) {
+  .sub:has(.concessionLayout) > .tabs { grid-template-columns:repeat(6,minmax(0,1fr)); gap:6px; }
+  .sub:has(.concessionLayout) > .tabs button { grid-column:span 2; font-size:.85rem; }
+  .sub:has(.concessionLayout) > .tabs button:nth-child(-n+2) { grid-column:span 3; }
   .snackBody { padding-inline: 3px; }
   .sizes button { font-size: .73rem; }
   .stepper { justify-content: space-between; flex: 1; }
