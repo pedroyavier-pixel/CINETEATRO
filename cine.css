@@ -2527,3 +2527,20 @@ button.offerCombo { display:grid; align-items:center; grid-template-columns:1fr 
 }
 @media(min-width:761px){.memberFeature .featureBody strong{max-width:56%}}
 @media(max-width:430px){.memberSnack .featureBody strong{max-width:63%;font-size:1.1rem}}
+
+/* Tráileres de la cartelera y de próximos estrenos */
+.future .actions:has(.glass) { gap: 12px; flex-wrap: wrap; }
+.future .actions:has(.glass) .saleNote { flex-basis: 100%; }
+.detailTrailer { margin: 0 0 18px; }
+.trailerPlayer small { color: var(--gold); font-weight: 600; }
+.trailerPlayer h3 { margin: 6px 0 0; font-size: clamp(1.2rem, 3vw, 1.9rem); }
+.trailerPlayer iframe { display: block; border-radius: 12px; background: #050608; }
+.trailerLinks { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; margin-top: 16px; }
+.trailerLinks a { margin-left: auto; }
+.trailerLinks svg { width: 16px; height: 16px; }
+@media (max-width: 480px) {
+  .trailerLinks { font-size: .8rem; gap: 10px; }
+  .trailerLinks .link { margin-right: 0; gap: 5px; }
+  .future .actions:has(.glass) { gap: 9px; }
+  .future .actions:has(.glass) .btn { flex: 1; padding-inline: 8px; }
+}

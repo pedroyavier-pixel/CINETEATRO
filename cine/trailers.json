@@ -1,0 +1,68 @@
+{
+  "avengers": {
+    "title": "Avengers: Doomsday",
+    "id": "eJUdJoySLII",
+    "kind": "trailer",
+    "channel": "Marvel Latinoamérica Oficial"
+  },
+  "angry-birds": {
+    "title": "The Angry Birds Movie 3",
+    "id": "qI_JqLRJh74",
+    "kind": "trailer",
+    "channel": "Paramount Pictures México"
+  },
+  "children": {
+    "title": "Children of Blood and Bone",
+    "id": "UP_F2coq5YI",
+    "kind": "trailer",
+    "channel": "Paramount Pictures México"
+  },
+  "ice-age": {
+    "title": "Ice Age: Boiling Point",
+    "id": "Bxq-Gqi0uyY",
+    "kind": "trailer",
+    "channel": "20th Century Studios LA"
+  },
+  "gatto": {
+    "title": "Gatto",
+    "id": "eqz9Cl83i3E",
+    "kind": "trailer",
+    "channel": "Disney Studios LA"
+  },
+  "sonic": {
+    "title": "Sonic the Hedgehog 4",
+    "id": "RxGLiK5sKiQ",
+    "kind": "trailer",
+    "channel": "Paramount Pictures México"
+  },
+  "zelda": {
+    "title": "The Legend of Zelda",
+    "id": "txvrAfNAtv8",
+    "kind": "trailer",
+    "channel": "Sony Pictures México"
+  },
+  "spider-man": {
+    "title": "Spider-Man: Beyond the Spider-Verse",
+    "id": "H50ZVIQJ3TQ",
+    "kind": "trailer",
+    "channel": "Sony Pictures México"
+  },
+  "shrek": {
+    "title": "Shrek 5",
+    "id": "CFeRaV32Zuo",
+    "kind": "teaser",
+    "channel": "Universal Pictures México"
+  },
+  "minecraft": {
+    "title": "A Minecraft Movie Squared",
+    "id": "ZU3_dLCAbGs",
+    "kind": "announcement",
+    "channel": "Warner Bros. Pictures Latinoamérica"
+  },
+  "bluey": {
+    "title": "The Bluey Movie",
+    "id": "-mTUwU7SmdA",
+    "kind": "teaser",
+    "channel": "Bluey · Español Canal Oficial"
+  }
+}
